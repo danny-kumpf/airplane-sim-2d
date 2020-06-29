@@ -51,12 +51,13 @@ if __name__ == '__main__':
     text = font.render("FPS: %.1f" % FPS, 1, (10, 10, 10))
     textpos = text.get_rect(centerx=screen.get_width() / 2)
     hud_pos = (100, 300)
-    needle_topleft = [155.0, 545.0]
+    needle_topleft = [0.0, 545.0]#[155.0, 545.0]
     elapsed = 1/FPS
     i = 0
     last_pic = None
     clock.tick(144)
     hold_click = False
+    gear_deployed = False
     m_needle_offset = 0
     while not A.is_crashed:
         i += 1
@@ -78,6 +79,10 @@ if __name__ == '__main__':
             elif event.type == pygame.MOUSEBUTTONUP:
                 if event.button == 1:
                     hold_click = False
+            elif event.type == pygame.KEYDOWN:
+                if event.key == 103:
+                    A.gear_deployed = not(A.gear_deployed)
+
 
         keys = pygame.key.get_pressed()
         if keys[pygame.K_LEFT] and not keys[pygame.K_RIGHT]:

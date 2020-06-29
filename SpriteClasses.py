@@ -10,7 +10,7 @@ class ElevatorNeedle(pygame.sprite.Sprite):
         self.rect = self.image.get_rect()
         #screen = pygame.display.get_surface()
         #self.area = screen.get_rect()
-        self.rect.topleft = (155.0, 455)
+        self.rect.topleft = (155, 415)# (155.0, 455)
 
     def update(self, m_pos, offset):
         new_top = m_pos[1] + offset
@@ -47,18 +47,18 @@ class Ground(pygame.sprite.Sprite):
             x1 = cam_pos[0] - hwidth[0]
             x2 = cam_pos[0] + hwidth[0]
             self.grass_coords = np.array([
-                np.array([x1[0], self.y - self.grass_height/2]),
-                np.array([x2[0], self.y - self.grass_height/2]),
-                np.array([x2[0], self.y + self.grass_height/2]),
-                np.array([x1[0], self.y + self.grass_height/2]),
+                np.array([x1[0], self.y - self.grass_height]),
+                np.array([x2[0], self.y - self.grass_height]),
+                np.array([x2[0], self.y]),
+                np.array([x1[0], self.y]),
             ]).transpose()
 
             y1 = cam_pos[1] - hwidth[1]
             self.dirt_coords = np.array([
                 np.array([x1[0], y1[0]]),
                 np.array([x2[0], y1[0]]),
-                np.array([x2[0], self.y - self.grass_height/2]),
-                np.array([x1[0], self.y - self.grass_height/2]),
+                np.array([x2[0], self.y - self.grass_height]),
+                np.array([x1[0], self.y - self.grass_height]),
             ]).transpose()
 
     def draw(self, pygame_screen, camera_pos, screen_size_m, ppm):
