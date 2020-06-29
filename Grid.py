@@ -19,8 +19,8 @@ class Grid:
         """self.coords (list of len-2 list of 2x1 ndarray)"""
         self._update_tick_positions(camera_position, screem_size_m)
 
-        hwx = screem_size_m[0] / 2
-        hwy = screem_size_m[1] / 2
+        hwx = 1.1 * screem_size_m[0] / 2
+        hwy = 1.1 * screem_size_m[1] / 2
         grid_coords = []
         for x in self.x_ticks:
             grid_coords.append([[x, camera_position[1] - hwy], [x, camera_position[1] + hwy]])
