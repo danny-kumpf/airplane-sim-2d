@@ -1,6 +1,6 @@
 # Airplane Game 2D
 
-[[__TOC__]]
+[[_TOC_]]
 
 ## Installation
 Requires the latest `numpy` and `pygame`, and python >=3.6 or so (`environment.yml` TODO). Installation of the `airplane_sim_2d` project is not required; you can just run `main.py` directly.
