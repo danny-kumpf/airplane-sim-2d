@@ -4,6 +4,8 @@
 
 A small 2D side-view airplane flight simulator built with `pygame`. It models a rigid-body plane with wing/tail aerodynamics (lift and drag from angle of attack), thrust, gravity, and spring-damper landing gear. Take off, fly around, and try to set the plane back down gently without crashing.
 
+![Screenshot of the game: the plane in flight above the grass, with the thrust indicator and elevator dial on the left and the zoom inset in the top-left corner.](sprites/game_screenshot.PNG)
+
 ## Install & run
 
 This project uses [uv](https://docs.astral.sh/uv/). It pins Python 3.9.1, `numpy==1.20.1`, and `pygame==2.0.1`; uv will fetch the right interpreter and dependencies for you.
