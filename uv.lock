@@ -1,0 +1,45 @@
+version = 1
+revision = 3
+requires-python = "==3.9.1"
+
+[[package]]
+name = "airplane-sim-2d"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "numpy" },
+    { name = "pygame" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "numpy", specifier = "==1.20.1" },
+    { name = "pygame", specifier = "==2.0.1" },
+]
+
+[[package]]
+name = "numpy"
+version = "1.20.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/d2/48/f445be426ccd9b2fb64155ac6730c7212358882e589cd3717477d739d9ff/numpy-1.20.1.zip", hash = "sha256:3bc63486a870294683980d76ec1e3efc786295ae00128f9ea38e2c6e74d5a60a", size = 7750776, upload-time = "2021-02-07T20:59:55.434Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/92/cb/f7344b3fd82809226ae26e468f801e1199f88edd0686b7ebc4ded622acf2/numpy-1.20.1-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:104f5e90b143dbf298361a99ac1af4cf59131218a045ebf4ee5990b83cff5fab", size = 16076838, upload-time = "2021-02-07T20:42:09.579Z" },
+    { url = "https://files.pythonhosted.org/packages/4f/4a/a5ece8a86866ee8e4438f342f84a848c796782c30e9901d7dd84f9182e3b/numpy-1.20.1-cp39-cp39-manylinux2010_i686.whl", hash = "sha256:89e5336f2bec0c726ac7e7cdae181b325a9c0ee24e604704ed830d241c5e47ff", size = 13312076, upload-time = "2021-02-07T20:42:56.618Z" },
+    { url = "https://files.pythonhosted.org/packages/26/56/9bc75b9038bf8560629c888db022dd985101b24f1e79afaf5bfb48138b34/numpy-1.20.1-cp39-cp39-manylinux2010_x86_64.whl", hash = "sha256:032be656d89bbf786d743fee11d01ef318b0781281241997558fa7950028dd29", size = 15354824, upload-time = "2021-02-07T20:43:50.381Z" },
+    { url = "https://files.pythonhosted.org/packages/03/ae/8d4f4d591a4cb8dca743cbda28c6d4ce0debe8787e32c58672385252d176/numpy-1.20.1-cp39-cp39-manylinux2014_aarch64.whl", hash = "sha256:66b467adfcf628f66ea4ac6430ded0614f5cc06ba530d09571ea404789064adc", size = 12672972, upload-time = "2021-02-07T20:44:35.812Z" },
+    { url = "https://files.pythonhosted.org/packages/f4/16/3b65497b1923244ebb65336990dfe46b243ec4c0b9605aebabb4001d33c4/numpy-1.20.1-cp39-cp39-win32.whl", hash = "sha256:12e4ba5c6420917571f1a5becc9338abbde71dd811ce40b37ba62dec7b39af6d", size = 11360652, upload-time = "2021-02-07T20:45:16.345Z" },
+    { url = "https://files.pythonhosted.org/packages/ab/bb/695066483b2329d0cfa3658cad0b1c007539d5247c054033a171b03cefa0/numpy-1.20.1-cp39-cp39-win_amd64.whl", hash = "sha256:9c94cab5054bad82a70b2e77741271790304651d584e2cdfe2041488e753863b", size = 13658624, upload-time = "2021-02-07T20:46:04.408Z" },
+]
+
+[[package]]
+name = "pygame"
+version = "2.0.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/c7/b8/06e02c7cca7aec915839927a9aa19f749ac17a3d2bb2610b945d2de0aa96/pygame-2.0.1.tar.gz", hash = "sha256:8b1e7b63f47aafcdd8849933b206778747ef1802bd3d526aca45ed77141e4001", size = 5536907, upload-time = "2020-12-24T13:47:26.753Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/12/89/6ae0aaceab0fd4ef0f8799295df02df78fba465216634cac446cac20cdeb/pygame-2.0.1-cp39-cp39-macosx_10_9_intel.whl", hash = "sha256:ed80b40da839d60f4c03915bb3638e3c96ea8c30e689d0cc309b7597d82cc217", size = 6931818, upload-time = "2020-12-24T13:32:15.03Z" },
+    { url = "https://files.pythonhosted.org/packages/b8/b0/04ad7333fc130d00ee927d33ea306533368e67f70e76d5669687f53d1905/pygame-2.0.1-cp39-cp39-manylinux1_i686.whl", hash = "sha256:fd6acd09d2a0fd3f616b18f977f399ed3dd95e2d6754f115837f026d19d62e10", size = 11021442, upload-time = "2020-12-24T13:23:36.766Z" },
+    { url = "https://files.pythonhosted.org/packages/5e/77/de70cf51dc3426354a9a96ac01375af957053bfda7a9eef565bb4639872e/pygame-2.0.1-cp39-cp39-manylinux1_x86_64.whl", hash = "sha256:d8059084ce54b2c3d7b2c8bacd5f6490db849b2d2d6e7368c160b08504c87e73", size = 11763467, upload-time = "2020-12-24T13:23:38.885Z" },
+    { url = "https://files.pythonhosted.org/packages/a8/73/4ea6093f47b3190de5f0ed2e96756a5eaff511004eea08e5c4539ae21d86/pygame-2.0.1-cp39-cp39-win32.whl", hash = "sha256:107d5f82f471baee4b9522a691cb320dd52dbf329ed7a0e9ab25f75cd3caf890", size = 4848359, upload-time = "2020-12-24T13:05:11.482Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/08/2359a882a9f6bcbedd4ba778960127cd7e412a2ef341ffc981ad805c5329/pygame-2.0.1-cp39-cp39-win_amd64.whl", hash = "sha256:07ed57062be4bb9741f57dab1751d95574c091c9958ed7e39cdb246d50903283", size = 5177664, upload-time = "2020-12-24T13:14:02.559Z" },
+]

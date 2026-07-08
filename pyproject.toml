@@ -1,0 +1,20 @@
+[project]
+name = "airplane-sim-2d"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Danny Kumpf", email = "dskumpf@gmail.com" }
+]
+requires-python = "==3.9.1"
+dependencies = [
+    "numpy==1.20.1",
+    "pygame==2.0.1",
+]
+
+# This is a runnable app, not a distributable library: the game is a set of
+# flat top-level modules at the repo root (main.py, Airplane.py, ...) run via
+# `python main.py`. Mark it non-packaged so uv manages the venv/deps without
+# trying to build an `airplane_sim_2d` wheel.
+[tool.uv]
+package = false
